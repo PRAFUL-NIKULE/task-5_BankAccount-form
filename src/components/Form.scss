@@ -1,0 +1,216 @@
+
+
+.bank-account-form {
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 10px;
+  max-width: 95%;
+  margin: auto;
+  margin-top: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  h2 {
+    margin-top: 1rem;
+    font-size: 2rem;
+    color: #333;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 0.5rem;
+  }
+
+
+  .type {
+    margin-top: 40px;
+    margin-bottom: 10px;
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+
+    &.radio-group {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .logo {
+      height: 100px;
+    }
+    
+  }
+
+  .form-actions1 {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    button {
+      padding: 0.5rem 1.5rem;
+      border: none;
+      border-radius: 6px;
+      background-color: orange;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+
+      &:hover {
+        background-color: rgb(218, 152, 29);
+      }
+
+      &:nth-child(2) {
+        background-color: transparent;
+        color: black;
+
+        &:hover {
+          border: 1px solid black;
+        }
+        
+      }
+    }
+      }
+
+      .interview-form {
+        margin-top: 200px;
+      }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 40px;
+  }
+
+  .form-row3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 40px;
+    margin-right: 200px;
+
+  }
+ 
+
+
+  label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    color: #333;
+
+    input,
+    select,
+    textarea {
+      padding: 0.5rem 0.75rem;
+      margin-top: 0.25rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+  }
+  
+  .checkbox-label {
+    flex-direction: row;
+    margin-top: 20px;
+  }
+
+  .checkbox-2 {
+    flex-direction: row;
+    margin-top: 20px;
+
+  }
+
+  .checkbox-2 {
+    display: inline-flex;
+    flex-direction: row;
+    margin-top: 20px;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    gap: 0.5em; 
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+  }
+
+  .checkbox-2 input[type="checkbox"] {
+    margin: 0; 
+    width: 16px;
+    height: 16px;
+  }
+
+  input[type='checkbox'] {
+    display: flex;
+    transform: scale(1.2);
+    margin-top: 20px;
+  }
+
+  .checkbox-label {
+    display: inline-flex;
+    flex-direction: row;
+    margin-top: 20px;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    gap: 0.5em; 
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+  }
+
+  .checkbox-label input[type="checkbox"] {
+    margin: 0; 
+    width: 16px;
+    height: 16px;
+  }
+
+
+  hr {
+    margin-top: 20px;
+    color: #b9b4b4;
+  }
+
+  .form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    button {
+      padding: 0.5rem 1.5rem;
+      border: none;
+      border-radius: 6px;
+      background-color: orange;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+
+      &:hover {
+        background-color: rgb(218, 152, 29);
+      }
+
+      &:nth-child(2) {
+        background-color: transparent;
+        color: black;
+        border: 1px solid black;
+
+        &:hover {
+          background-color: rgb(218, 152, 29);
+        }
+      }
+
+      &:nth-child(3) {
+        background-color: transparent;
+        color: black;
+
+        &:hover {
+          border: 1px solid black;
+        }
+      }
+    }
+  }
+}
+
+
